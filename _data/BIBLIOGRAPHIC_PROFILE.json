@@ -687,7 +687,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Role of a person",
     "Obligation": "SHOULD",
-    "Vocabulary": "See the lists of roles for [makers](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#mogelijke-sleutels-1), [contributors](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#bijdrager), and [publisher](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#mogelijke-sleutels-3)."
+    "Vocabulary": "See the lists of roles for [makers](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_1), [contributors](../../../../metadata/viaa/algemeen.md#bijdrager), and [publisher](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_3)."
   },
   {
     "ID": "BICP46",
@@ -1117,7 +1117,7 @@
     "Level": "Package",
     "Path": "/metadata/preservation/premis.xml",
     "Section": "preservation",
-    "Description": "If the SIP contains a PDF file (which SHOULD contain all pages of the written work, cf. [supra](#pdf), the `preservation/premis.xml` file MUST contain a PREMIS event of type `creation` to link the TIFF and ALTO XML files to the PDF file. With this event, the two representations containing the TIFF and the ALTO XML files MUST receive the PREMIS linking object role `source` and the representation containing the PDF file MUST receive the PREMIS linking object role `outcome`. See the [section about PREMIS events](../sip_structure/5_structure_package.md#adding-provenance-of-representations) and [example 1 below](#example-transcription-event) for more information about the structure of PREMIS events.",
+    "Description": "If the SIP contains a PDF file (which SHOULD contain all pages of the written work, cf. [supra](#pdf), the `preservation/premis.xml` file MUST contain a PREMIS event of type `creation` to link the TIFF and ALTO XML files to the PDF file. With this event, the two representations containing the TIFF and the ALTO XML files MUST receive the PREMIS linking object role `source` and the representation containing the PDF file MUST receive the PREMIS linking object role `outcome`. See the [section about PREMIS events](../sip_structure/5_structure_package.md#adding-provenance-of-representations) and [example 2 below](#example-creation-event) for more information about the structure of PREMIS events.",
     "Cardinality": "",
     "Datatype": "",
     "Name": "",
