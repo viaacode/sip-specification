@@ -84,14 +84,14 @@ A summary of all possible references and their obligation is given in the table 
 
 | Pointer | Obligation | Target |
 | ------- | ---------- | ---------- |
-| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Metadata']/@DMDID`](#structMap-csip-div-div-metadata-dmdid) | MUST | [`mets/dmdSec/@ID`](#dmdSec-id) |
-| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Metadata']/@ADMID`](#structMap-csip-div-div-metadata-admid) | MUST | [`mets/amdSec/digiprovMD/@ID`](#digiprovMD-id) |
-| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Documentation']/fptr/@FILEID`](#structMap-csip-div-div-documentation-fptr-fileid) | MUST | [`mets/fileSec/fileGrp/@ID`](#fileGrp-id) or [`mets/fileSec/fileGrp/file/@ID`](#file-id) if allowed by the profile. |
-| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Schemas']/fptr/@FILEID`](#structMap-csip-div-div-schemas-fptr-fileid) | MUST | [`mets/fileSec/fileGrp/@ID`](#fileGrp-id) or [`mets/fileSec/fileGrp/file/@ID`](#file-id) if allowed by the profile. |
-| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Representations/representation_*']/mptr/@xlink:title`](#structMap-csip-div-div-representations-fptr-fileid) | SHOULD | [`mets/fileSec/fileGrp/@ID`](#fileGrp-id) (or [`mets/fileSec/fileGrp/file/@ID`](#file-id) if allowed by the profile.)  |
-| [`mets/fileSec/fileGrp/@ADMID`](#fileGrp-admid) | MAY | [`mets/amdSec/digiprovMD/@ID`](#digiprovMD-id) |
-| [`mets/fileSec/fileGrp/file/@DMDID`](#fileGrp-file-dmdid) | MAY | [`mets/dmdSec/@ID`](#dmdSec-id) |
-| [`mets/fileSec/fileGrp/file/@ADMID`](#fileGrp-file-admid) | MAY | [`mets/amdSec/digiprovMD/@ID`](#digiprovMD-id) |
+| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Metadata']/@DMDID`](#MSIP132) | MUST | [`mets/dmdSec/@ID`](#MSIP55) |
+| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Metadata']/@ADMID`](#MSIP131) | MUST | [`mets/amdSec/digiprovMD/@ID`](#MSIP70) |
+| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Documentation']/fptr/@FILEID`](#MSIP137) | MUST | [`mets/fileSec/fileGrp/@ID`](#MSIP107) or [`mets/fileSec/fileGrp/file/@ID`](#MSIP109) if allowed by the profile. |
+| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Schemas']/fptr/@FILEID`](#MSIP142) | MUST | [`mets/fileSec/fileGrp/@ID`](#MSIP107) or [`mets/fileSec/fileGrp/file/@ID`](#MSIP109) if allowed by the profile. |
+| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Representations/representation_*']/mptr/@xlink:title`](#MSIP147) | SHOULD | [`mets/fileSec/fileGrp/@ID`](#MSIP107) (or [`mets/fileSec/fileGrp/file/@ID`](#MSIP109) if allowed by the profile.) |
+| [`mets/fileSec/fileGrp/@ADMID`](#MSIP103) | MAY | [`mets/amdSec/digiprovMD/@ID`](#MSIP70) |
+| [`mets/fileSec/fileGrp/file/@DMDID`](#MSIP117) | MAY | [`mets/dmdSec/@ID`](#MSIP55) |
+| [`mets/fileSec/fileGrp/file/@ADMID`](#MSIP116) | MAY | [`mets/amdSec/digiprovMD/@ID`](#MSIP70) |
 
 
 ### `<mets>` section
