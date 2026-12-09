@@ -178,7 +178,7 @@ In total, the SIP contains 6 metadata files:
 The `dc.xml` of the package level describes the IE using [the DCTERMS metadata schema](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/).
 It contains minimal metadata such as a title, a description, an identifier, a date of creation and of issuance...
 
-The identifier is used to link the `dc.xml` file to the corresponding PREMIS object in the `preservation/premis.xml` file of the package level (see [here](../sip_structure/5_structure_package.md#shareduuidinfo) for more information).
+The identifier is used to link the `dc.xml` file to the corresponding PREMIS object in the `preservation/premis.xml` file of the package level (see [here](../profiles/basic.md#connecting-the-descriptive-metadata-to-premis) for more information).
 
 Note that, as opposed to the `mods.xml` file, the `dc.xml` file is optional according to the newspaper SIP profile.
 
@@ -210,7 +210,7 @@ Note that, as opposed to the `mods.xml` file, the `dc.xml` file is optional acco
 The `mods.xml` of the package level describes the IE using [the MODS metadata schema](https://www.loc.gov/standards/mods/).
 It contains minimal metadata such as a title, a description, an identifier, a date of creation and of issuance...
 
-The identifier is used to link the `mods.xml` file to the corresponding PREMIS object in the `preservation/premis.xml` file of the package level (this is similar to the use of `<dcterms:identifier/>` described [here](../sip_structure/5_structure_package.md#shareduuidinfo)).
+The identifier is used to link the `mods.xml` file to the corresponding PREMIS object in the `preservation/premis.xml` file of the package level (this is similar to the use of `<dcterms:identifier/>` described [here](../profiles/basic.md#connecting-the-descriptive-metadata-to-premis)).
 
 Note that only a subset of MODS elements are obligatory in the newspaper SIP profile.
 The examples below and in the sample mentioned earlier therefore only serve as an illustration of possible elements rather than as an exhaustive list of obligatory elements.
