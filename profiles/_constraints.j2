@@ -5,7 +5,7 @@
 | Name | {{ constraint.Name }} |
 | Description | {{ constraint.Description }} |
 {% if constraint.Datatype is defined and constraint.Datatype %}| Datatype | {{ constraint.Datatype }} |
-{% endif %}{% if constraint.Vocabulary is defined and constraint.Vocabulary %}| Vocabulary | {{ constraint.Vocabulary }} |
+{% endif %}{% if (constraint.Vocabulary is defined and constraint.Vocabulary) or (constraint.VocabularyNote is defined and constraint.VocabularyNote) %}| Vocabulary | {% for term in constraint.Vocabulary %}<code>{{ term | e }}</code>{% if not loop.last %}<br>{% endif %}{% endfor %}{% if constraint.VocabularyNote is defined and constraint.VocabularyNote %}{% if constraint.Vocabulary %}<br>{% endif %}{{ constraint.VocabularyNote }}{% endif %} |
 {% endif %}| Cardinality | {{ constraint.Cardinality }} |
 | Obligation | {{ constraint.Obligation }} |
 {% endfor %}
