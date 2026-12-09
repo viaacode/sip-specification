@@ -12,7 +12,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP2",
@@ -27,7 +27,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP3",
@@ -42,7 +42,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP4",
@@ -57,7 +57,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP5",
@@ -72,7 +72,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP6",
@@ -87,7 +87,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP7",
@@ -102,7 +102,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP8",
@@ -117,7 +117,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP9",
@@ -132,7 +132,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP10",
@@ -147,7 +147,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP11",
@@ -162,7 +162,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP12",
@@ -177,7 +177,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP13",
@@ -192,7 +192,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP14",
@@ -207,7 +207,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP15",
@@ -222,7 +222,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP16",
@@ -237,7 +237,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP87",
@@ -252,7 +252,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP88",
@@ -267,7 +267,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP17",
@@ -282,7 +282,7 @@
     "Datatype": "",
     "Name": "MODS root element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP18",
@@ -297,7 +297,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS version attribute",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP19",
@@ -312,7 +312,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "MODS identifier element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP20",
@@ -327,7 +327,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS record identifier",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP21",
@@ -342,7 +342,7 @@
     "Datatype": "",
     "Name": "MODS main titleInfo element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP22",
@@ -357,7 +357,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS title element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP23",
@@ -372,7 +372,7 @@
     "Datatype": "",
     "Name": "MODS alternative titleInfo element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP24",
@@ -387,7 +387,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS title type attribute",
     "Obligation": "MUST",
-    "Vocabulary": "`alternative`"
+    "Vocabulary": [
+      "alternative"
+    ]
   },
   {
     "ID": "BICP25",
@@ -402,7 +404,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS alternative title other type attribute",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP26",
@@ -417,7 +419,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS title element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP27",
@@ -432,7 +434,7 @@
     "Datatype": "",
     "Name": "MODS language element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP28",
@@ -447,7 +449,7 @@
     "Datatype": "[BCP47](../2_terminology.md#bcp47)",
     "Name": "MODS language code element",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP29",
@@ -462,7 +464,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS language text element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP30",
@@ -477,7 +479,11 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS type of resource element",
     "Obligation": "MUST",
-    "Vocabulary": "`Newspaper Edition`, `Notated music`, `Text`"
+    "Vocabulary": [
+      "Newspaper Edition",
+      "Notated music",
+      "Text"
+    ]
   },
   {
     "ID": "BICP31",
@@ -492,7 +498,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS type manuscript",
     "Obligation": "MAY",
-    "Vocabulary": "`yes`"
+    "Vocabulary": [
+      "yes"
+    ]
   },
   {
     "ID": "BICP32",
@@ -507,7 +515,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS abstract element",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP33",
@@ -522,7 +530,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS genre element",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP36",
@@ -537,7 +545,7 @@
     "Datatype": "",
     "Name": "MODS subject element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP37",
@@ -552,7 +560,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS topic element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP86",
@@ -567,7 +575,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS geographic element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP38",
@@ -582,7 +590,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "License element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP39",
@@ -597,7 +605,7 @@
     "Datatype": "",
     "Name": "MODS name element",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP40",
@@ -612,7 +620,10 @@
     "Datatype": "",
     "Name": "MODS name type attribute",
     "Obligation": "MUST",
-    "Vocabulary": "`personal`, `corporate`"
+    "Vocabulary": [
+      "personal",
+      "corporate"
+    ]
   },
   {
     "ID": "BICP41",
@@ -627,7 +638,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Family name of a person",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP42",
@@ -642,7 +653,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Given name of a person",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP43",
@@ -657,7 +668,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Name of a person",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP44",
@@ -672,7 +683,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Name of a company or organization",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP45",
@@ -687,7 +698,8 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Role of a person",
     "Obligation": "SHOULD",
-    "Vocabulary": "See the lists of roles for [makers](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_1), [contributors](../../../../metadata/viaa/algemeen.md#bijdrager), and [publisher](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_3)."
+    "Vocabulary": [],
+    "VocabularyNote": "See the lists of roles for [makers](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_1), [contributors](../../../../metadata/viaa/algemeen.md#bijdrager), and [publisher](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_3)."
   },
   {
     "ID": "BICP46",
@@ -702,7 +714,7 @@
     "Datatype": "",
     "Name": "MODS originInfo element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP47",
@@ -717,7 +729,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS issuance date element",
     "Obligation": "MUST",
-    "Vocabulary": "`publication`"
+    "Vocabulary": [
+      "publication"
+    ]
   },
   {
     "ID": "BICP48",
@@ -732,7 +746,7 @@
     "Datatype": "",
     "Name": "MODS publisher element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP49",
@@ -747,7 +761,7 @@
     "Datatype": "[EDTF](../2_terminology.md#edtf)",
     "Name": "MODS creation date element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP50",
@@ -762,7 +776,7 @@
     "Datatype": "[EDTF](../2_terminology.md#edtf)",
     "Name": "MODS issuance date element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP51",
@@ -777,7 +791,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS issuance element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP52",
@@ -792,7 +806,7 @@
     "Datatype": "",
     "Name": "MODS place element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP53",
@@ -807,7 +821,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS place term text element",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP54",
@@ -822,7 +836,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS place term code element",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP57",
@@ -837,7 +851,7 @@
     "Datatype": "",
     "Name": "MODS physical description element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP58",
@@ -852,7 +866,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS physical description note element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP59",
@@ -867,7 +881,10 @@
     "Datatype": "",
     "Name": "MODS physical description note type attribute",
     "Obligation": "MUST",
-    "Vocabulary": "`statement of responsibility`, `condition`"
+    "Vocabulary": [
+      "statement of responsibility",
+      "condition"
+    ]
   },
   {
     "ID": "BICP60",
@@ -882,7 +899,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS extent element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP61",
@@ -897,7 +914,12 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS extent element unit attribute",
     "Obligation": "MUST",
-    "Vocabulary": "`cm`, `mm`, `sheets`, `pages`"
+    "Vocabulary": [
+      "cm",
+      "mm",
+      "sheets",
+      "pages"
+    ]
   },
   {
     "ID": "BICP62",
@@ -912,7 +934,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS form element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP63",
@@ -927,7 +949,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS form type attribute",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP66",
@@ -942,7 +964,7 @@
     "Datatype": "",
     "Name": "MODS related item element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP67",
@@ -957,7 +979,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "related item identifier",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP68",
@@ -972,7 +994,7 @@
     "Datatype": "",
     "Name": "MODS related series element",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP69",
@@ -987,7 +1009,7 @@
     "Datatype": "[Integer](../2_terminology.md#integer)",
     "Name": "series number",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP70",
@@ -1002,7 +1024,7 @@
     "Datatype": "[Integer](../2_terminology.md#integer)",
     "Name": "page number",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP71",
@@ -1017,7 +1039,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Abraham ID",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP72",
@@ -1032,7 +1054,7 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Abraham URI",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP73",
@@ -1047,7 +1069,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "MODS relatedItem title element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP74",
@@ -1062,7 +1084,7 @@
     "Datatype": "[EDTF](../2_terminology.md#edtf)",
     "Name": "MODS relatedItem issuance date element",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP75",
@@ -1077,7 +1099,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP76",
@@ -1092,7 +1114,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP77",
@@ -1107,7 +1129,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP78",
@@ -1122,7 +1144,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP79",
@@ -1137,7 +1159,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP80",
@@ -1152,7 +1174,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP81",
@@ -1167,7 +1189,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP82",
@@ -1182,7 +1204,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP83",
@@ -1197,7 +1219,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP84",
@@ -1212,7 +1234,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BICP85",
@@ -1227,6 +1249,6 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   }
 ]

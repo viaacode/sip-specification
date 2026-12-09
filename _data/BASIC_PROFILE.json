@@ -12,7 +12,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP2",
@@ -27,7 +27,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP3",
@@ -42,7 +42,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP4",
@@ -57,7 +57,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP5",
@@ -72,7 +72,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP6",
@@ -87,7 +87,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP7",
@@ -102,7 +102,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP8",
@@ -117,7 +117,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP9",
@@ -132,7 +132,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP10",
@@ -147,7 +147,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP11",
@@ -162,7 +162,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP12",
@@ -177,7 +177,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP13",
@@ -192,7 +192,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP14",
@@ -207,7 +207,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP15",
@@ -222,7 +222,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP16",
@@ -237,7 +237,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP17",
@@ -252,7 +252,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP18",
@@ -267,7 +267,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP19",
@@ -282,7 +282,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP20",
@@ -297,7 +297,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP21",
@@ -312,7 +312,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP22",
@@ -327,7 +327,7 @@
     "Datatype": "",
     "Name": "DCTERMS root element",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP23",
@@ -342,7 +342,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Title",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP24",
@@ -357,7 +357,7 @@
     "Datatype": "[Language String](../2_terminology.md#lang-strings)",
     "Name": "Alternative title",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP25",
@@ -372,7 +372,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Identifier",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP26",
@@ -387,7 +387,7 @@
     "Datatype": "[XML Schema duration](../2_terminology.md#xsd-duration)",
     "Name": "Duration",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP27",
@@ -402,7 +402,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "Available",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP28",
@@ -417,7 +417,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Description",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP29",
@@ -432,7 +432,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Abstract",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP30",
@@ -447,7 +447,7 @@
     "Datatype": "[EDTF](../2_terminology.md#edtf)",
     "Name": "Creation date",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP31",
@@ -462,7 +462,7 @@
     "Datatype": "[EDTF](../2_terminology.md#edtf)",
     "Name": "Date issued",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP32",
@@ -477,7 +477,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Publisher",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP33",
@@ -492,7 +492,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Contributor",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP34",
@@ -507,7 +507,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Creator",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP35",
@@ -522,7 +522,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Spatial",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP36",
@@ -537,7 +537,7 @@
     "Datatype": "[Language String](../2_terminology.md#lang-strings)",
     "Name": "Temporal",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP37",
@@ -552,7 +552,7 @@
     "Datatype": "[Language String](../2_terminology.md#lang-strings)",
     "Name": "Subject",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP38",
@@ -567,7 +567,7 @@
     "Datatype": "[BCP47](../2_terminology.md#bcp47)",
     "Name": "Language",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP39",
@@ -582,7 +582,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "License",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Status": "deprecated"
   },
   {
@@ -598,7 +598,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Rights holder",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Status": "deprecated"
   },
   {
@@ -614,7 +614,7 @@
     "Datatype": "[Language string](../2_terminology.md#lang-strings)",
     "Name": "Rights",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Status": "deprecated"
   },
   {
@@ -630,7 +630,19 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type",
     "Obligation": "MUST",
-    "Vocabulary": "`Audio`, `DVD`, `DVDChapter`, `Film`, `Image`, `NewspaperIssue`, `NewspaperIssuePage`, `Video`, `SilentFilm`, `SoundFilm`, `3DArtwork`"
+    "Vocabulary": [
+      "Audio",
+      "DVD",
+      "DVDChapter",
+      "Film",
+      "Image",
+      "NewspaperIssue",
+      "NewspaperIssuePage",
+      "Video",
+      "SilentFilm",
+      "SoundFilm",
+      "3DArtwork"
+    ]
   },
   {
     "ID": "BACP43",
@@ -645,7 +657,17 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Format",
     "Obligation": "MUST",
-    "Vocabulary": "`audio`, `video`, `film`, `paper`, `newspaper`, `newspaperpage`, `videofragment`, `audiofragment`, `image`"
+    "Vocabulary": [
+      "audio",
+      "video",
+      "film",
+      "paper",
+      "newspaper",
+      "newspaperpage",
+      "videofragment",
+      "audiofragment",
+      "image"
+    ]
   },
   {
     "ID": "BACP44",
@@ -660,7 +682,7 @@
     "Datatype": "",
     "Name": "Creator artwork",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP45",
@@ -675,7 +697,7 @@
     "Datatype": "",
     "Name": "Creator artwork",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP46",
@@ -690,7 +712,7 @@
     "Datatype": "",
     "Name": "Creator artwork",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP47",
@@ -705,7 +727,73 @@
     "Datatype": "[String](../2_terminology.md#string) or [URI](../2_terminology.md#uri)",
     "Name": "Agent role",
     "Obligation": "MAY",
-    "Vocabulary": "`archivist``architect``arranger``author``choreographer``filmmaker``composer``set-designer``documentary-maker``photographer``photography``interviewee``graphic-designer``interviewer``costume-designer``artist``creator``editor``production-house``director``reporter``screenwriter``writer``soundtrack``translator``videographer``executor``actor``dancer``conductor``musician``narrator``producer``co-producer``publisher``present``advisor``depicted``absent``librarian``artistic-director``assistant``lighting``contributor``cameraman``commentator``digitization-partner``distributor``dramaturg``exhibitor``manufacturer``sound``soundman``makeup-artist``news-anchor``announcer``researcher``recipient``client``press-agency``post-production``sponsor``technical-advisor``excused``chairman`"
+    "Vocabulary": [
+      "archivist",
+      "architect",
+      "arranger",
+      "author",
+      "choreographer",
+      "filmmaker",
+      "composer",
+      "set-designer",
+      "documentary-maker",
+      "photographer",
+      "photography",
+      "interviewee",
+      "graphic-designer",
+      "interviewer",
+      "costume-designer",
+      "artist",
+      "creator",
+      "editor",
+      "production-house",
+      "director",
+      "reporter",
+      "screenwriter",
+      "writer",
+      "soundtrack",
+      "translator",
+      "videographer",
+      "executor",
+      "actor",
+      "dancer",
+      "conductor",
+      "musician",
+      "narrator",
+      "producer",
+      "co-producer",
+      "publisher",
+      "present",
+      "advisor",
+      "depicted",
+      "absent",
+      "librarian",
+      "artistic-director",
+      "assistant",
+      "lighting",
+      "contributor",
+      "cameraman",
+      "commentator",
+      "digitization-partner",
+      "distributor",
+      "dramaturg",
+      "exhibitor",
+      "manufacturer",
+      "sound",
+      "soundman",
+      "makeup-artist",
+      "news-anchor",
+      "announcer",
+      "researcher",
+      "recipient",
+      "client",
+      "press-agency",
+      "post-production",
+      "sponsor",
+      "technical-advisor",
+      "excused",
+      "chairman"
+    ]
   },
   {
     "ID": "BACP48",
@@ -720,7 +808,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Agent name",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP49",
@@ -735,7 +823,7 @@
     "Datatype": "[EDTF](../2_terminology.md#edtf)",
     "Name": "Agent birth date",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP50",
@@ -750,7 +838,7 @@
     "Datatype": "[EDTF](../2_terminology.md#edtf)",
     "Name": "Agent death date",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP51",
@@ -765,7 +853,7 @@
     "Datatype": "",
     "Name": "Height artwork",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP52",
@@ -780,7 +868,7 @@
     "Datatype": "",
     "Name": "Width artwork",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP53",
@@ -795,7 +883,7 @@
     "Datatype": "",
     "Name": "Depth artwork",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP54",
@@ -810,7 +898,7 @@
     "Datatype": "",
     "Name": "Depth artwork",
     "Obligation": "SHOULD",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP55",
@@ -825,7 +913,7 @@
     "Datatype": "[Float](../2_terminology.md#float)",
     "Name": "Value",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP56",
@@ -840,7 +928,11 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Unit Code",
     "Obligation": "SHOULD",
-    "Vocabulary": "`MMT`, `CMT`, `MTR`"
+    "Vocabulary": [
+      "MMT",
+      "CMT",
+      "MTR"
+    ]
   },
   {
     "ID": "BACP57",
@@ -855,7 +947,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Unit Code",
     "Obligation": "SHOULD",
-    "Vocabulary": "`KGM`"
+    "Vocabulary": [
+      "KGM"
+    ]
   },
   {
     "ID": "BACP58",
@@ -870,7 +964,11 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Unit Text",
     "Obligation": "MUST",
-    "Vocabulary": "`mm`, `cm`, `m`"
+    "Vocabulary": [
+      "mm",
+      "cm",
+      "m"
+    ]
   },
   {
     "ID": "BACP59",
@@ -885,7 +983,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Unit Text",
     "Obligation": "MUST",
-    "Vocabulary": "`kg`"
+    "Vocabulary": [
+      "kg"
+    ]
   },
   {
     "ID": "BACP60",
@@ -900,7 +1000,7 @@
     "Datatype": "[Language String](../2_terminology.md#lang-strings)",
     "Name": "Art medium",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP61",
@@ -915,7 +1015,7 @@
     "Datatype": "[Language String](../2_terminology.md#lang-strings)",
     "Name": "Artform",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP62",
@@ -930,7 +1030,7 @@
     "Datatype": "[Language String](../2_terminology.md#lang-strings)",
     "Name": "Credit text",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP63",
@@ -945,7 +1045,7 @@
     "Datatype": "[Language String](../2_terminology.md#lang-strings)",
     "Name": "Genre",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP64",
@@ -960,7 +1060,7 @@
     "Datatype": "",
     "Name": "Is part of episode",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP65",
@@ -975,7 +1075,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Name episode",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP66",
@@ -990,7 +1090,7 @@
     "Datatype": "",
     "Name": "Is part of archive",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP67",
@@ -1005,7 +1105,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Name archive",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP78",
@@ -1020,7 +1120,7 @@
     "Datatype": "",
     "Name": "Has subarchive",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP68",
@@ -1035,7 +1135,7 @@
     "Datatype": "",
     "Name": "Is part of series",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP69",
@@ -1050,7 +1150,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Name series",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP70",
@@ -1065,7 +1165,7 @@
     "Datatype": "[Integer](../2_terminology.md#integer)",
     "Name": "Number series",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP71",
@@ -1080,7 +1180,7 @@
     "Datatype": "",
     "Name": "Has subseries",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP72",
@@ -1095,7 +1195,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Name subseries",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP73",
@@ -1110,7 +1210,7 @@
     "Datatype": "",
     "Name": "Is part of broadcast event",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP74",
@@ -1125,7 +1225,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Name broadcast event",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP75",
@@ -1140,7 +1240,7 @@
     "Datatype": "",
     "Name": "Is part of season",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP76",
@@ -1155,7 +1255,7 @@
     "Datatype": "[Unique language strings](../2_terminology.md#unique-lang-strings)",
     "Name": "Name season",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP77",
@@ -1170,7 +1270,7 @@
     "Datatype": "[Integer](../2_terminology.md#integer)",
     "Name": "Number season",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP79",
@@ -1185,7 +1285,7 @@
     "Datatype": "",
     "Name": "Performer",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP80",
@@ -1200,7 +1300,7 @@
     "Datatype": "",
     "Name": "Producer",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP81",
@@ -1215,7 +1315,7 @@
     "Datatype": "",
     "Name": "Broadcasting organization",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP82",
@@ -1230,7 +1330,7 @@
     "Datatype": "",
     "Name": "Licence distributor",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP83",
@@ -1245,7 +1345,7 @@
     "Datatype": "",
     "Name": "Owner",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "BACP84",
@@ -1260,6 +1360,6 @@
     "Datatype": "",
     "Name": "Copyright holder",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   }
 ]

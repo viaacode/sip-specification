@@ -12,7 +12,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -29,7 +29,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -46,7 +46,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -63,7 +63,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -80,7 +80,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -97,7 +97,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -114,7 +114,7 @@
     "Datatype": "",
     "Name": "METS root element",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": "1..1"
   },
@@ -131,7 +131,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Package identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..1"
   },
@@ -148,7 +148,50 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Content category",
     "Obligation": "MUST",
-    "Vocabulary": "`Textual works – Print``Textual works – Digital``Textual works – Electronic Serials``Digital Musical Composition (score-based representations)``Musical Scores - Print``Musical Scores - Digital``Photographs – Print``Photographs – Digital``Other Graphic Images – Print``Other Graphic Images – Digital``Microforms``Audio – On Tangible Medium (digital or analog)``Audio – Media-independent (digital)``Motion Pictures – Digital and Physical Media``Video – File-based and Physical Media``Software``Software and Video Games``Email``Datasets``Geospatial Data``Geographic Information System (GIS) - Vector Data``GIS Raster and Georeferenced Images``GIS Vector and Raster Combined``Non-GIS Cartographic``2D and 3D Computer Aided Design``Design (schematics, architectural drawings) - Print``Scanned 3D Objects (output from photogrammetry scanning)``Databases``Websites``Web Archives``Collection``Event``Image``Interactive resource``Moving image``Sound``Still image``Text``Physical object``Service``Mixed``Other`",
+    "Vocabulary": [
+      "Textual works – Print",
+      "Textual works – Digital",
+      "Textual works – Electronic Serials",
+      "Digital Musical Composition (score-based representations)",
+      "Musical Scores - Print",
+      "Musical Scores - Digital",
+      "Photographs – Print",
+      "Photographs – Digital",
+      "Other Graphic Images – Print",
+      "Other Graphic Images – Digital",
+      "Microforms",
+      "Audio – On Tangible Medium (digital or analog)",
+      "Audio – Media-independent (digital)",
+      "Motion Pictures – Digital and Physical Media",
+      "Video – File-based and Physical Media",
+      "Software",
+      "Software and Video Games",
+      "Email",
+      "Datasets",
+      "Geospatial Data",
+      "Geographic Information System (GIS) - Vector Data",
+      "GIS Raster and Georeferenced Images",
+      "GIS Vector and Raster Combined",
+      "Non-GIS Cartographic",
+      "2D and 3D Computer Aided Design",
+      "Design (schematics, architectural drawings) - Print",
+      "Scanned 3D Objects (output from photogrammetry scanning)",
+      "Databases",
+      "Websites",
+      "Web Archives",
+      "Collection",
+      "Event",
+      "Image",
+      "Interactive resource",
+      "Moving image",
+      "Sound",
+      "Still image",
+      "Text",
+      "Physical object",
+      "Service",
+      "Mixed",
+      "Other"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..1"
   },
@@ -165,7 +208,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Other content category",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -182,7 +225,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Content information type specification",
     "Obligation": "MUST",
-    "Vocabulary": "`OTHER`",
+    "Vocabulary": [
+      "OTHER"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": ""
   },
@@ -199,7 +244,12 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Other content information type specification",
     "Obligation": "MUST",
-    "Vocabulary": "`https://data.hetarchief.be/id/sip/3.0/basic``https://data.hetarchief.be/id/sip/3.0/bibliographic``https://data.hetarchief.be/id/sip/3.0/material-artwork``https://data.hetarchief.be/id/sip/3.0/film`",
+    "Vocabulary": [
+      "https://data.hetarchief.be/id/sip/3.0/basic",
+      "https://data.hetarchief.be/id/sip/3.0/bibliographic",
+      "https://data.hetarchief.be/id/sip/3.0/material-artwork",
+      "https://data.hetarchief.be/id/sip/3.0/film"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": ""
   },
@@ -216,7 +266,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "METS profile",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..1"
   },
@@ -233,7 +283,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Package name",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": "0..1"
   },
@@ -250,7 +300,7 @@
     "Datatype": "",
     "Name": "Package header",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..1"
   },
@@ -267,7 +317,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "Package creation datetime",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..1"
   },
@@ -284,7 +334,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "Package last modification datetime",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": "0..1"
   },
@@ -301,7 +351,15 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Package status",
     "Obligation": "MAY",
-    "Vocabulary": "`NEW``SUPPLEMENT``REPLACEMENT``TEST``VERSION``DELETE``OTHER`",
+    "Vocabulary": [
+      "NEW",
+      "SUPPLEMENT",
+      "REPLACEMENT",
+      "TEST",
+      "VERSION",
+      "DELETE",
+      "OTHER"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": "0..1 - vocabulary is EARK"
   },
@@ -318,7 +376,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "OAIS Package type information",
     "Obligation": "MUST",
-    "Vocabulary": "`SIP`",
+    "Vocabulary": [
+      "SIP"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": ""
   },
@@ -335,7 +395,7 @@
     "Datatype": "",
     "Name": "SIP creator software agent",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -352,7 +412,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "SIP creator software agent role",
     "Obligation": "MUST",
-    "Vocabulary": "`CREATOR`",
+    "Vocabulary": [
+      "CREATOR"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -369,7 +431,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "SIP creator software agent type",
     "Obligation": "MUST",
-    "Vocabulary": "`OTHER`",
+    "Vocabulary": [
+      "OTHER"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -386,7 +450,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "SIP creator software agent other type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -403,7 +467,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "SIP creator software agent name",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -420,7 +484,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "SIP creator software agent additional information",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -437,7 +501,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Classification of the SIP creator software agent additional information",
     "Obligation": "MUST",
-    "Vocabulary": "`SOFTWARE VERSION`",
+    "Vocabulary": [
+      "SOFTWARE VERSION"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -454,7 +520,7 @@
     "Datatype": "",
     "Name": "Archival creator agent",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -471,7 +537,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Archival creator agent role",
     "Obligation": "MUST",
-    "Vocabulary": "`ARCHIVIST`",
+    "Vocabulary": [
+      "ARCHIVIST"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -488,7 +556,9 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Archival creator agent type",
     "Obligation": "MUST",
-    "Vocabulary": "`ORGANIZATION`",
+    "Vocabulary": [
+      "ORGANIZATION"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -505,7 +575,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Archival creator agent name",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -522,7 +592,7 @@
     "Datatype": "[OR-id](../2_terminology.md#or-id)",
     "Name": "Archival creator agent additional information",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -539,7 +609,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Classification of the archival creator agent additional information",
     "Obligation": "MUST",
-    "Vocabulary": "`IDENTIFICATIONCODE`",
+    "Vocabulary": [
+      "IDENTIFICATIONCODE"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -556,7 +628,7 @@
     "Datatype": "",
     "Name": "Submitting agent",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -573,7 +645,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Submitting agent role",
     "Obligation": "MUST",
-    "Vocabulary": "`CREATOR`",
+    "Vocabulary": [
+      "CREATOR"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -590,7 +664,9 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Submitting agent type",
     "Obligation": "MUST",
-    "Vocabulary": "`ORGANIZATION`",
+    "Vocabulary": [
+      "ORGANIZATION"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -607,7 +683,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Submitting agent name",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -624,7 +700,7 @@
     "Datatype": "[OR-id](../2_terminology.md#or-id)",
     "Name": "Submitting agent additional information",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -641,7 +717,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Classification of the submitting agent agent additional information",
     "Obligation": "MUST",
-    "Vocabulary": "`IDENTIFICATIONCODE`",
+    "Vocabulary": [
+      "IDENTIFICATIONCODE"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -658,7 +736,7 @@
     "Datatype": "",
     "Name": "Contact person agent",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -675,7 +753,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Contact person agent role",
     "Obligation": "MUST",
-    "Vocabulary": "`CREATOR`",
+    "Vocabulary": [
+      "CREATOR"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -692,7 +772,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Contact person agent type",
     "Obligation": "MUST",
-    "Vocabulary": "`INDIVIDUAL`",
+    "Vocabulary": [
+      "INDIVIDUAL"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -709,7 +791,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Contact person agent name",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -726,7 +808,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Contact person agent additional information",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -743,7 +825,7 @@
     "Datatype": "",
     "Name": "Preservation agent",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -760,7 +842,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Preservation agent role",
     "Obligation": "MUST",
-    "Vocabulary": "`PRESERVATION`",
+    "Vocabulary": [
+      "PRESERVATION"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -777,7 +861,11 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Preservation agent type",
     "Obligation": "MUST",
-    "Vocabulary": "`ORGANIZATION``INDIVIDUAL``OTHER`",
+    "Vocabulary": [
+      "ORGANIZATION",
+      "INDIVIDUAL",
+      "OTHER"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -794,7 +882,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Preservation agent name",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -811,7 +899,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Preservation agent additional information",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -828,7 +916,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Classification of the preservation agent additional information",
     "Obligation": "MUST",
-    "Vocabulary": "`IDENTIFICATIONCODE`",
+    "Vocabulary": [
+      "IDENTIFICATIONCODE"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -845,7 +935,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Submission agreement",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -862,7 +952,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Previous submission agreement",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -879,7 +969,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Archival reference code",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -896,7 +986,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Previous archival reference code",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -913,7 +1003,7 @@
     "Datatype": "",
     "Name": "Descriptive metadata section",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -930,7 +1020,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Descriptive metadata section identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -947,7 +1037,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "Descriptive metadata creation datetime",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -964,7 +1054,10 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Status of the descriptive metadata",
     "Obligation": "SHOULD",
-    "Vocabulary": "`CURRENT``SUPERSEDED`",
+    "Vocabulary": [
+      "CURRENT",
+      "SUPERSEDED"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -981,7 +1074,7 @@
     "Datatype": "",
     "Name": "Reference to the document with the descriptive metadata",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -998,7 +1091,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of locator",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1015,7 +1108,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of link",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1032,7 +1125,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Resource location",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1049,7 +1142,11 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Type of descriptive metadata",
     "Obligation": "MUST",
-    "Vocabulary": "`MODS``DC``OTHER`",
+    "Vocabulary": [
+      "MODS",
+      "DC",
+      "OTHER"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1066,7 +1163,7 @@
     "Datatype": "[IANA mime type](../2_terminology.md#mimetype)",
     "Name": "File mime type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1083,7 +1180,7 @@
     "Datatype": "[Integer](../2_terminology.md#integer)",
     "Name": "File size",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1100,7 +1197,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "File creation datetime",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1117,7 +1214,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File checksum",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1134,7 +1231,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File checksum type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1151,7 +1248,7 @@
     "Datatype": "",
     "Name": "Administrative metadata section",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1168,7 +1265,7 @@
     "Datatype": "",
     "Name": "Digital provenance metadata",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1185,7 +1282,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Digital provenance metadata identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1202,7 +1299,10 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Status of the digital provenance metadata",
     "Obligation": "SHOULD",
-    "Vocabulary": "`CURRENT``SUPERSEDED`",
+    "Vocabulary": [
+      "CURRENT",
+      "SUPERSEDED"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1219,7 +1319,7 @@
     "Datatype": "",
     "Name": "Reference to the file with the preservation metadata.",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1236,7 +1336,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of locator",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1253,7 +1353,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of link",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1270,7 +1370,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Resource location",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1287,7 +1387,9 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Type of preservation metadata",
     "Obligation": "MUST",
-    "Vocabulary": "`PREMIS`",
+    "Vocabulary": [
+      "PREMIS"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1304,7 +1406,7 @@
     "Datatype": "[IANA mime type](../2_terminology.md#mimetype)",
     "Name": "File mime type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1321,7 +1423,7 @@
     "Datatype": "[Integer](../2_terminology.md#integer)",
     "Name": "File size",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1338,7 +1440,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "File creation datetime",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1355,7 +1457,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File checksum",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1372,7 +1474,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File checksum type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1389,7 +1491,7 @@
     "Datatype": "",
     "Name": "Rights metadata",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1407,7 +1509,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Rights metadata identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1425,7 +1527,10 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Status of the rights metadata",
     "Obligation": "SHOULD",
-    "Vocabulary": "`CURRENT``SUPERSEDED`",
+    "Vocabulary": [
+      "CURRENT",
+      "SUPERSEDED"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1443,7 +1548,7 @@
     "Datatype": "",
     "Name": "Reference to the document with the rights metadata (when not embedded within the METS.xml file).",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1461,7 +1566,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of locator",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1479,7 +1584,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of link",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1497,7 +1602,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Resource location",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1515,7 +1620,11 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Type of preservation metadata",
     "Obligation": "MUST",
-    "Vocabulary": "`PREMIS``METSRIGHTS``OTHER`",
+    "Vocabulary": [
+      "PREMIS",
+      "METSRIGHTS",
+      "OTHER"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1533,7 +1642,7 @@
     "Datatype": "[IANA mime type](../2_terminology.md#mimetype)",
     "Name": "File mime type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1551,7 +1660,7 @@
     "Datatype": "[Integer](../2_terminology.md#integer)",
     "Name": "File size",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1569,7 +1678,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "File creation datetime",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1587,7 +1696,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File checksum",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1605,7 +1714,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File checksum type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": "",
     "Status": "deprecated"
@@ -1623,7 +1732,7 @@
     "Datatype": "",
     "Name": "mets/fileSec",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1640,7 +1749,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1657,7 +1766,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1674,7 +1783,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1691,7 +1800,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "File section identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1708,7 +1817,7 @@
     "Datatype": "",
     "Name": "Documentation file group",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1725,7 +1834,7 @@
     "Datatype": "",
     "Name": "Schema file group",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1742,7 +1851,7 @@
     "Datatype": "",
     "Name": "Representations file group",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1759,7 +1868,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Reference to administrative metadata",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1776,7 +1885,7 @@
     "Datatype": "",
     "Name": "Content Information Type Specification",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1793,7 +1902,7 @@
     "Datatype": "",
     "Name": "Other Content Information Type Specification",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1810,7 +1919,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Description of the use of the file group",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1827,7 +1936,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "File group identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1844,7 +1953,7 @@
     "Datatype": "",
     "Name": "File",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1861,7 +1970,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "File identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1878,7 +1987,7 @@
     "Datatype": "[IANA mime type](../2_terminology.md#mimetype)",
     "Name": "File mimetype",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1895,7 +2004,7 @@
     "Datatype": "[Integer](../2_terminology.md#integer)",
     "Name": "File size",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1912,7 +2021,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "File creation datetime",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1929,7 +2038,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File checksum",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1946,7 +2055,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File checksum type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1963,7 +2072,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "File original identification",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1980,7 +2089,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "File reference to administrative metadata",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -1997,7 +2106,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "File reference to descriptive metadata",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2014,7 +2123,7 @@
     "Datatype": "",
     "Name": "File locator reference",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2031,7 +2140,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of locator",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2048,7 +2157,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of link",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2065,7 +2174,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Resource location",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2082,7 +2191,7 @@
     "Datatype": "",
     "Name": "Structural description of the package",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2099,7 +2208,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of structural description",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2116,7 +2225,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Name of the structural description",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2133,7 +2242,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Structural description identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2150,7 +2259,7 @@
     "Datatype": "",
     "Name": "Main structural division",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2167,7 +2276,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Main structural division identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2184,7 +2293,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Metadata division",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2201,7 +2310,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Metadata division identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2218,7 +2327,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Metadata division label",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2235,7 +2344,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Metadata division references administrative metadata",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2252,7 +2361,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Metadata division references descriptive metadata",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2269,7 +2378,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Documentation division",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2286,7 +2395,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Documentation division identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2303,7 +2412,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Documentation division label",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2320,7 +2429,7 @@
     "Datatype": "",
     "Name": "Documentation file references",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2337,7 +2446,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Documentation file group reference pointer",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2354,7 +2463,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Schema division",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2371,7 +2480,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Schema division identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2388,7 +2497,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Schema division label",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2405,7 +2514,7 @@
     "Datatype": "",
     "Name": "Schema file reference",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2422,7 +2531,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Schema file group reference",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2439,7 +2548,7 @@
     "Datatype": "",
     "Name": "Representation division",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2456,7 +2565,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Representations division identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2473,7 +2582,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Representations division label",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2490,7 +2599,7 @@
     "Datatype": "",
     "Name": "Representation METS pointer",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2507,7 +2616,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Representations division file references",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2524,7 +2633,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "Resource location",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2541,7 +2650,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of link",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2558,7 +2667,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Type of locator",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2575,7 +2684,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": ""
   },
@@ -2592,7 +2701,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2609,7 +2718,7 @@
     "Datatype": "",
     "Name": "PREMIS root element",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2626,7 +2735,7 @@
     "Datatype": "",
     "Name": "PREMIS version attribute",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -2643,7 +2752,7 @@
     "Datatype": "",
     "Name": "Schema location declaration",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2660,7 +2769,7 @@
     "Datatype": "",
     "Name": "PREMIS object element",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2677,7 +2786,7 @@
     "Datatype": "",
     "Name": "Object type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2694,7 +2803,7 @@
     "Datatype": "",
     "Name": "Object identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2711,7 +2820,12 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS standard identifiers`](https://id.loc.gov/vocabulary/identifiers.html))",
     "Name": "Object identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID``MEEMOO-LOCAL-ID``MEEMOO-PID`and all keys from [this list](/docs/metadata/viaa/algemeen.md#mogelijke-sleutels).",
+    "Vocabulary": [
+      "UUID",
+      "MEEMOO-LOCAL-ID",
+      "MEEMOO-PID"
+    ],
+    "VocabularyNote": "and all keys from [this list](/docs/metadata/viaa/algemeen.md#mogelijke-sleutels).",
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2728,7 +2842,7 @@
     "Datatype": "[String](../2_terminology.md#string) (depending on the value of the `premis:objectIdentifierType`)",
     "Name": "Object identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2745,7 +2859,7 @@
     "Datatype": "",
     "Name": "PREMIS relationship",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2762,7 +2876,9 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Relationship type",
     "Obligation": "MUST",
-    "Vocabulary": "`structural`",
+    "Vocabulary": [
+      "structural"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2779,7 +2895,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Relationship type authority attribute",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2796,7 +2912,13 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Relationship subtype",
     "Obligation": "MUST",
-    "Vocabulary": "`is represented by``has master copy``has mezzanine copy``has part``is part of`",
+    "Vocabulary": [
+      "is represented by",
+      "has master copy",
+      "has mezzanine copy",
+      "has part",
+      "is part of"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2813,7 +2935,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Relationship subtype authority attribute",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2830,7 +2952,7 @@
     "Datatype": "",
     "Name": "Related object identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2847,7 +2969,11 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS standard identifiers`](https://id.loc.gov/vocabulary/identifiers.html))",
     "Name": "Related object identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID``ID`...",
+    "Vocabulary": [
+      "UUID",
+      "ID"
+    ],
+    "VocabularyNote": "...",
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2864,7 +2990,7 @@
     "Datatype": "[String](../2_terminology.md#string) (depending on the value of the `premis:relatedObjectIdentifierType`)",
     "Name": "Related object identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2881,7 +3007,7 @@
     "Datatype": "",
     "Name": "PREMIS event element",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2898,7 +3024,7 @@
     "Datatype": "",
     "Name": "Event identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2915,7 +3041,11 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS standard identifiers`](https://id.loc.gov/vocabulary/identifiers.html))",
     "Name": "Event identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID``ID`...",
+    "Vocabulary": [
+      "UUID",
+      "ID"
+    ],
+    "VocabularyNote": "...",
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2932,7 +3062,7 @@
     "Datatype": "[String](../2_terminology.md#string) (depending on the value of the `premis:eventIdentifierType`)",
     "Name": "Event identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2949,7 +3079,31 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "PREMIS event type",
     "Obligation": "MUST",
-    "Vocabulary": "`baking``calibration``check-in``check-out``cleaning``compression``decompression``editing``format-identification``ingest``inspection``registration``transcoding``transcription``transfer``transform``digital-transfer``digitization``quality-control``repair``validation``migration``creation`",
+    "Vocabulary": [
+      "baking",
+      "calibration",
+      "check-in",
+      "check-out",
+      "cleaning",
+      "compression",
+      "decompression",
+      "editing",
+      "format-identification",
+      "ingest",
+      "inspection",
+      "registration",
+      "transcoding",
+      "transcription",
+      "transfer",
+      "transform",
+      "digital-transfer",
+      "digitization",
+      "quality-control",
+      "repair",
+      "validation",
+      "migration",
+      "creation"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2966,7 +3120,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "Event datetime",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -2983,7 +3137,7 @@
     "Datatype": "",
     "Name": "Event detail information",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3000,7 +3154,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Event detail",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3017,7 +3171,7 @@
     "Datatype": "",
     "Name": "Event outcome information",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3034,7 +3188,11 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS event outcome`](https://id.loc.gov/vocabulary/preservation/eventOutcome.html))",
     "Name": "Event outcome",
     "Obligation": "MUST",
-    "Vocabulary": "`fail``success``warning`",
+    "Vocabulary": [
+      "fail",
+      "success",
+      "warning"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3051,7 +3209,11 @@
     "Datatype": "[URI](../2_terminology.md#uri); fixed vocabulary",
     "Name": "Event outcome value URI",
     "Obligation": "MAY",
-    "Vocabulary": "`http://id.loc.gov/vocabulary/preservation/eventOutcome/fai``http://id.loc.gov/vocabulary/preservation/eventOutcome/suc``http://id.loc.gov/vocabulary/preservation/eventOutcome/war`",
+    "Vocabulary": [
+      "http://id.loc.gov/vocabulary/preservation/eventOutcome/fai",
+      "http://id.loc.gov/vocabulary/preservation/eventOutcome/suc",
+      "http://id.loc.gov/vocabulary/preservation/eventOutcome/war"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3068,7 +3230,7 @@
     "Datatype": "",
     "Name": "Linking agent identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..*"
   },
@@ -3085,7 +3247,10 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Linking agent identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID``MEEMOO-OR-ID`",
+    "Vocabulary": [
+      "UUID",
+      "MEEMOO-OR-ID"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3102,7 +3267,7 @@
     "Datatype": "[String](../2_terminology.md#string) (depending on the value of the `premis:linkingAgentIdentifierType`)",
     "Name": "Linking agent identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3119,7 +3284,13 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS Event Related Agent Role`](http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole))",
     "Name": "Linking agent role",
     "Obligation": "MAY",
-    "Vocabulary": "`authorizer``executing program``implementer``validator``instrument`",
+    "Vocabulary": [
+      "authorizer",
+      "executing program",
+      "implementer",
+      "validator",
+      "instrument"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..*"
   },
@@ -3136,7 +3307,12 @@
     "Datatype": "[URI](../2_terminology.md#uri); fixed vocabulary",
     "Name": "Linking agent role value URI",
     "Obligation": "MAY",
-    "Vocabulary": "`http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole/aut``http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole/exe``http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole/imp``http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole/val`",
+    "Vocabulary": [
+      "http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole/aut",
+      "http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole/exe",
+      "http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole/imp",
+      "http://id.loc.gov/vocabulary/preservation/eventRelatedAgentRole/val"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3153,7 +3329,7 @@
     "Datatype": "",
     "Name": "Linking object identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..*"
   },
@@ -3170,7 +3346,12 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS standard identifiers`](https://id.loc.gov/vocabulary/identifiers.html))",
     "Name": "Linking object identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID``MEEMOO-LOCAL-ID``MEEMOO-PID`and all keys from [this list](/docs/metadata/viaa/algemeen.md#mogelijke-sleutels).",
+    "Vocabulary": [
+      "UUID",
+      "MEEMOO-LOCAL-ID",
+      "MEEMOO-PID"
+    ],
+    "VocabularyNote": "and all keys from [this list](/docs/metadata/viaa/algemeen.md#mogelijke-sleutels).",
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3187,7 +3368,7 @@
     "Datatype": "[String](../2_terminology.md#string) (depending on the value of the `premis:linkingObjectIdentifierType`)",
     "Name": "Linking object identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3204,7 +3385,10 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary from [`PREMIS Event Related Object Role`](http://id.loc.gov/vocabulary/preservation/eventRelatedObjectRole))",
     "Name": "Linking object role",
     "Obligation": "MUST",
-    "Vocabulary": "`source``outcome`",
+    "Vocabulary": [
+      "source",
+      "outcome"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..*"
   },
@@ -3221,7 +3405,10 @@
     "Datatype": "[URI](../2_terminology.md#uri); fixed vocabulary",
     "Name": "Linking agent role value URI",
     "Obligation": "MAY",
-    "Vocabulary": "`http://id.loc.gov/vocabulary/preservation/eventRelatedObjectRole/sou``http://id.loc.gov/vocabulary/preservation/eventRelatedObjectRole/out`",
+    "Vocabulary": [
+      "http://id.loc.gov/vocabulary/preservation/eventRelatedObjectRole/sou",
+      "http://id.loc.gov/vocabulary/preservation/eventRelatedObjectRole/out"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3238,7 +3425,7 @@
     "Datatype": "",
     "Name": "PREMIS agent element",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3255,7 +3442,7 @@
     "Datatype": "",
     "Name": "Agent identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3272,7 +3459,11 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS standard identifiers`](https://id.loc.gov/vocabulary/identifiers.html))",
     "Name": "Agent identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID``ID`...",
+    "Vocabulary": [
+      "UUID",
+      "ID"
+    ],
+    "VocabularyNote": "...",
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3289,7 +3480,7 @@
     "Datatype": "[String](../2_terminology.md#string) (depending on the value of the `premis:agentIdentifierType`)",
     "Name": "Agent identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3306,7 +3497,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Agent name",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..*"
   },
@@ -3323,7 +3514,12 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary from [PREMIS Agent Type](https://id.loc.gov/vocabulary/preservation/agentType.html)",
     "Name": "Agent type",
     "Obligation": "MUST",
-    "Vocabulary": "`person``organization``hardware``software`",
+    "Vocabulary": [
+      "person",
+      "organization",
+      "hardware",
+      "software"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..1"
   },
@@ -3340,7 +3536,7 @@
     "Datatype": "",
     "Name": "Agent extra metadata",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "0..*"
   },
@@ -3357,7 +3553,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3374,7 +3570,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3391,7 +3587,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3408,7 +3604,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3425,7 +3621,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3442,7 +3638,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3459,7 +3655,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3476,7 +3672,7 @@
     "Datatype": "",
     "Name": "METS root element",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3493,7 +3689,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Representation identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3510,7 +3706,50 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Content category",
     "Obligation": "MUST",
-    "Vocabulary": "`Textual works – Print``Textual works – Digital``Textual works – Electronic Serials``Digital Musical Composition (score-based representations)``Musical Scores - Print``Musical Scores - Digital``Photographs – Print``Photographs – Digital``Other Graphic Images – Print``Other Graphic Images – Digital``Microforms``Audio – On Tangible Medium (digital or analog)``Audio – Media-independent (digital)``Motion Pictures – Digital and Physical Media``Video – File-based and Physical Media``Software``Software and Video Games``Email``Datasets``Geospatial Data``Geographic Information System (GIS) - Vector Data``GIS Raster and Georeferenced Images``GIS Vector and Raster Combined``Non-GIS Cartographic``2D and 3D Computer Aided Design``Design (schematics, architectural drawings) - Print``Scanned 3D Objects (output from photogrammetry scanning)``Databases``Websites``Web Archives``Collection``Event``Image``Interactive resource``Moving image``Sound``Still image``Text``Physical object``Service``Mixed``Other`",
+    "Vocabulary": [
+      "Textual works – Print",
+      "Textual works – Digital",
+      "Textual works – Electronic Serials",
+      "Digital Musical Composition (score-based representations)",
+      "Musical Scores - Print",
+      "Musical Scores - Digital",
+      "Photographs – Print",
+      "Photographs – Digital",
+      "Other Graphic Images – Print",
+      "Other Graphic Images – Digital",
+      "Microforms",
+      "Audio – On Tangible Medium (digital or analog)",
+      "Audio – Media-independent (digital)",
+      "Motion Pictures – Digital and Physical Media",
+      "Video – File-based and Physical Media",
+      "Software",
+      "Software and Video Games",
+      "Email",
+      "Datasets",
+      "Geospatial Data",
+      "Geographic Information System (GIS) - Vector Data",
+      "GIS Raster and Georeferenced Images",
+      "GIS Vector and Raster Combined",
+      "Non-GIS Cartographic",
+      "2D and 3D Computer Aided Design",
+      "Design (schematics, architectural drawings) - Print",
+      "Scanned 3D Objects (output from photogrammetry scanning)",
+      "Databases",
+      "Websites",
+      "Web Archives",
+      "Collection",
+      "Event",
+      "Image",
+      "Interactive resource",
+      "Moving image",
+      "Sound",
+      "Still image",
+      "Text",
+      "Physical object",
+      "Service",
+      "Mixed",
+      "Other"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3527,7 +3766,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Other content category",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3544,7 +3783,7 @@
     "Datatype": "[URL](../2_terminology.md#url)",
     "Name": "METS profile",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3561,7 +3800,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Package name",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3578,7 +3817,7 @@
     "Datatype": "",
     "Name": "Representation header",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3595,7 +3834,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "Representation creation datetime",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3612,7 +3851,7 @@
     "Datatype": "[XML Schema datetime](../2_terminology.md#xsd-datetime)",
     "Name": "Representation last modification datetime",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3629,7 +3868,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "OAIS Package type information",
     "Obligation": "MUST",
-    "Vocabulary": "`SIP`",
+    "Vocabulary": [
+      "SIP"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3646,7 +3887,15 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Representation status",
     "Obligation": "MAY",
-    "Vocabulary": "`NEW``SUPPLEMENT``REPLACEMENT``TEST``VERSION``DELETE``OTHER`",
+    "Vocabulary": [
+      "NEW",
+      "SUPPLEMENT",
+      "REPLACEMENT",
+      "TEST",
+      "VERSION",
+      "DELETE",
+      "OTHER"
+    ],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3663,7 +3912,7 @@
     "Datatype": "",
     "Name": "Agent",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3680,7 +3929,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Agent role",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3697,7 +3946,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Agent type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3714,7 +3963,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Agent other type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3731,7 +3980,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Agent name",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3748,7 +3997,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Agent additional information",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3765,7 +4014,7 @@
     "Datatype": "",
     "Name": "Content division",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3782,7 +4031,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Content division identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3799,7 +4048,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Content division label",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3816,7 +4065,7 @@
     "Datatype": "",
     "Name": "Content division file references",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3833,7 +4082,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Content division file group references",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3850,7 +4099,7 @@
     "Datatype": "",
     "Name": "PREMIS root element",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3867,7 +4116,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3884,7 +4133,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3901,7 +4150,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3918,7 +4167,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "",
     "Cardinality XSD": ""
   },
@@ -3935,7 +4184,7 @@
     "Datatype": "",
     "Name": "PREMIS version attribute",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3952,7 +4201,7 @@
     "Datatype": "",
     "Name": "Schema location declaration",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3969,7 +4218,7 @@
     "Datatype": "",
     "Name": "PREMIS object",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -3986,7 +4235,7 @@
     "Datatype": "",
     "Name": "Object type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4003,7 +4252,7 @@
     "Datatype": "",
     "Name": "Object identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4020,7 +4269,11 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS standard identifiers`](https://id.loc.gov/vocabulary/identifiers.html))",
     "Name": "Object identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID``MEEMOO-LOCAL-ID`and all keys from [this list](/docs/metadata/viaa/algemeen.md#mogelijke-sleutels).",
+    "Vocabulary": [
+      "UUID",
+      "MEEMOO-LOCAL-ID"
+    ],
+    "VocabularyNote": "and all keys from [this list](/docs/metadata/viaa/algemeen.md#mogelijke-sleutels).",
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4037,7 +4290,7 @@
     "Datatype": "[String](../2_terminology.md#string) (depending on the value of the `premis:objectIdentifierType`)",
     "Name": "Object identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4054,7 +4307,7 @@
     "Datatype": "",
     "Name": "PREMIS relationship",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4071,7 +4324,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Relationship type",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4088,7 +4341,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Relationship type authority attribute",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4105,7 +4358,13 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Relationship subtype",
     "Obligation": "MUST",
-    "Vocabulary": "`represents``is master copy of``is mezzanine copy of``includes``is included in`",
+    "Vocabulary": [
+      "represents",
+      "is master copy of",
+      "is mezzanine copy of",
+      "includes",
+      "is included in"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4122,7 +4381,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Relationship subtype authority attribute",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4139,7 +4398,7 @@
     "Datatype": "",
     "Name": "Related object identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4156,7 +4415,11 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (e.g. [`PREMIS standard identifiers`](https://id.loc.gov/vocabulary/identifiers.html))",
     "Name": "Related object identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`ID``UUID`...",
+    "Vocabulary": [
+      "ID",
+      "UUID"
+    ],
+    "VocabularyNote": "...",
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4173,7 +4436,7 @@
     "Datatype": "[String](../2_terminology.md#string) (depending on the value of the `premis:relatedObjectIdentifierType`)",
     "Name": "Related object identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4190,7 +4453,7 @@
     "Datatype": "",
     "Name": "Object characteristics",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS heeft 1..*"
   },
@@ -4207,7 +4470,7 @@
     "Datatype": "",
     "Name": "Fixity",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS heeft 0..*"
   },
@@ -4224,7 +4487,9 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Message digest algorithm",
     "Obligation": "MUST",
-    "Vocabulary": "`MD5`",
+    "Vocabulary": [
+      "MD5"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4241,7 +4506,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Message digest algorithm authority attribute",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4258,7 +4523,7 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Message digest algorithm authority URI",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4275,7 +4540,9 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Message digest algorithm value URI",
     "Obligation": "MAY",
-    "Vocabulary": "`http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/md5`",
+    "Vocabulary": [
+      "http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/md5"
+    ],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4292,7 +4559,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Message digest",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4309,7 +4576,7 @@
     "Datatype": "Integer",
     "Name": "File size",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS heeft 0..1"
   },
@@ -4326,7 +4593,7 @@
     "Datatype": "",
     "Name": "File format identification",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4343,7 +4610,7 @@
     "Datatype": "",
     "Name": "File format designation",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": "Designation en/of Registry MOET aanwezig zijn"
   },
@@ -4360,7 +4627,7 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary (from a format or technical registry, e.g. [PRONOM](https://www.nationalarchives.gov.uk/PRONOM/Default.aspx))",
     "Name": "File format name",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4377,7 +4644,7 @@
     "Datatype": "",
     "Name": "File format version",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4394,7 +4661,7 @@
     "Datatype": "",
     "Name": "Format registry",
     "Obligation": "SHOULD",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": "Designation en/of Registry MOET aanwezig zijn"
   },
@@ -4411,7 +4678,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Format registry name",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4428,7 +4695,7 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Format registry key",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4445,7 +4712,7 @@
     "Datatype": "",
     "Name": "Format registry role",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS heeft 0..*"
   },
@@ -4462,7 +4729,7 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Format registry role authority",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4479,7 +4746,7 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Format registry role value URI",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4496,7 +4763,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Original filename",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS heeft 0..1"
   },
@@ -4513,7 +4780,7 @@
     "Datatype": "",
     "Name": "Rights",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4530,7 +4797,7 @@
     "Datatype": "",
     "Name": "Rights-status statement",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not distinguish rights bases"
   },
@@ -4547,7 +4814,7 @@
     "Datatype": "",
     "Name": "Rights statement identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4564,7 +4831,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Rights statement identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`URI`",
+    "Vocabulary": [
+      "URI"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows other values"
   },
@@ -4581,7 +4850,14 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Reuse-condition identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "`https://creativecommons.org/publicdomain/zero/1.0/``https://creativecommons.org/licenses/by/4.0/``https://creativecommons.org/licenses/by-nc-nd/4.0/``https://creativecommons.org/licenses/by-sa/4.0/``https://creativecommons.org/licenses/by-nc/4.0/``https://data.hetarchief.be/id/reuse-license/non-public-license`",
+    "Vocabulary": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://creativecommons.org/licenses/by-nc/4.0/",
+      "https://data.hetarchief.be/id/reuse-license/non-public-license"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -4598,7 +4874,10 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Rights basis",
     "Obligation": "MUST",
-    "Vocabulary": "`other``license`",
+    "Vocabulary": [
+      "other",
+      "license"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows additional values"
   },
@@ -4615,7 +4894,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Rights basis authority",
     "Obligation": "MAY",
-    "Vocabulary": "`rightsBasis`",
+    "Vocabulary": [
+      "rightsBasis"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not fix the value"
   },
@@ -4632,7 +4913,9 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Rights basis authority URI",
     "Obligation": "MAY",
-    "Vocabulary": "`http://id.loc.gov/vocabulary/preservation/rightsBasis`",
+    "Vocabulary": [
+      "http://id.loc.gov/vocabulary/preservation/rightsBasis"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not fix the value"
   },
@@ -4649,7 +4932,10 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Rights basis value URI",
     "Obligation": "MAY",
-    "Vocabulary": "`http://id.loc.gov/vocabulary/preservation/rightsBasis/oth``http://id.loc.gov/vocabulary/preservation/rightsBasis/lic`",
+    "Vocabulary": [
+      "http://id.loc.gov/vocabulary/preservation/rightsBasis/oth",
+      "http://id.loc.gov/vocabulary/preservation/rightsBasis/lic"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not fix the value"
   },
@@ -4666,7 +4952,7 @@
     "Datatype": "",
     "Name": "Other rights information",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4683,7 +4969,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Other rights basis",
     "Obligation": "MUST",
-    "Vocabulary": "`rightsstatement`",
+    "Vocabulary": [
+      "rightsstatement"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -4700,7 +4988,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Other rights basis authority",
     "Obligation": "MUST",
-    "Vocabulary": "`dcterms`",
+    "Vocabulary": [
+      "dcterms"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS makes the attribute optional and does not fix the value"
   },
@@ -4717,7 +5007,9 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Other rights basis authority URI",
     "Obligation": "MUST",
-    "Vocabulary": "`http://purl.org/dc/terms/`",
+    "Vocabulary": [
+      "http://purl.org/dc/terms/"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS makes the attribute optional and does not fix the value"
   },
@@ -4734,7 +5026,9 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Other rights basis value URI",
     "Obligation": "MUST",
-    "Vocabulary": "`http://purl.org/dc/terms/RightsStatement`",
+    "Vocabulary": [
+      "http://purl.org/dc/terms/RightsStatement"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS makes the attribute optional and does not fix the value"
   },
@@ -4751,7 +5045,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Other rights note",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4768,7 +5062,7 @@
     "Datatype": "",
     "Name": "Linked object identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows zero or more"
   },
@@ -4785,7 +5079,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Linked object identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID`",
+    "Vocabulary": [
+      "UUID"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -4802,7 +5098,7 @@
     "Datatype": "[UUID](../2_terminology.md#uuid)",
     "Name": "Linked object identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -4819,7 +5115,7 @@
     "Datatype": "",
     "Name": "Rights extension",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows zero or more extensions"
   },
@@ -4836,7 +5132,7 @@
     "Datatype": "",
     "Name": "Access policy",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -4853,7 +5149,7 @@
     "Datatype": "",
     "Name": "Access permission",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -4870,7 +5166,22 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Access permission URI",
     "Obligation": "MUST",
-    "Vocabulary": "`https://data.hetarchief.be/id/rights/onderwijs-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/onderwijs-metadata-beperkt-raadplegen``https://data.hetarchief.be/id/rights/onderwijs-materiaal-deels-raadplegen``https://data.hetarchief.be/id/rights/onderzoek-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/onderzoek-metadata-uitgebreid-raadplegen``https://data.hetarchief.be/id/rights/intramuros-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/intramuros-metadata-uitgebreid-raadplegen``https://data.hetarchief.be/id/rights/tussencontentpartners-metadata-uitgebreid-raadplegen``https://data.hetarchief.be/id/rights/tussencontentpartners-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/publiek-metadata-beperkt-raadplegen``https://data.hetarchief.be/id/rights/publiek-metadata-uitgebreid-raadplegen``https://data.hetarchief.be/id/rights/publiek-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/publiek-materiaal-deels-raadplegen``https://data.hetarchief.be/id/rights/publiek-materiaal-volledig-downloaden`",
+    "Vocabulary": [
+      "https://data.hetarchief.be/id/rights/onderwijs-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/onderwijs-metadata-beperkt-raadplegen",
+      "https://data.hetarchief.be/id/rights/onderwijs-materiaal-deels-raadplegen",
+      "https://data.hetarchief.be/id/rights/onderzoek-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/onderzoek-metadata-uitgebreid-raadplegen",
+      "https://data.hetarchief.be/id/rights/intramuros-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/intramuros-metadata-uitgebreid-raadplegen",
+      "https://data.hetarchief.be/id/rights/tussencontentpartners-metadata-uitgebreid-raadplegen",
+      "https://data.hetarchief.be/id/rights/tussencontentpartners-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-metadata-beperkt-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-metadata-uitgebreid-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-materiaal-deels-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-materiaal-volledig-downloaden"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -4887,7 +5198,7 @@
     "Datatype": "",
     "Name": "Access prohibition",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -4904,7 +5215,15 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Prohibition motivation",
     "Obligation": "MUST",
-    "Vocabulary": "`contractual-agreements``portrait-right``gdpr-privacy``legally-determined``ethics``work-product``internal-policy`",
+    "Vocabulary": [
+      "contractual-agreements",
+      "portrait-right",
+      "gdpr-privacy",
+      "legally-determined",
+      "ethics",
+      "work-product",
+      "internal-policy"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -4921,7 +5240,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Prohibition note",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -4938,7 +5257,7 @@
     "Datatype": "",
     "Name": "Rights",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4955,7 +5274,7 @@
     "Datatype": "",
     "Name": "Rights-status statement",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not distinguish rights bases"
   },
@@ -4972,7 +5291,7 @@
     "Datatype": "",
     "Name": "Rights statement identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -4989,7 +5308,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Rights statement identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`URI`",
+    "Vocabulary": [
+      "URI"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows other values"
   },
@@ -5006,7 +5327,14 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Reuse-condition identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "`https://creativecommons.org/publicdomain/zero/1.0/``https://creativecommons.org/licenses/by/4.0/``https://creativecommons.org/licenses/by-nc-nd/4.0/``https://creativecommons.org/licenses/by-sa/4.0/``https://creativecommons.org/licenses/by-nc/4.0/``https://data.hetarchief.be/id/reuse-license/non-public-license`",
+    "Vocabulary": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "https://creativecommons.org/licenses/by-sa/4.0/",
+      "https://creativecommons.org/licenses/by-nc/4.0/",
+      "https://data.hetarchief.be/id/reuse-license/non-public-license"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -5023,7 +5351,10 @@
     "Datatype": "[ID](../2_terminology.md#id)",
     "Name": "Rights basis",
     "Obligation": "MUST",
-    "Vocabulary": "`other``license`",
+    "Vocabulary": [
+      "other",
+      "license"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows additional values"
   },
@@ -5040,7 +5371,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Rights basis authority",
     "Obligation": "MAY",
-    "Vocabulary": "`rightsBasis`",
+    "Vocabulary": [
+      "rightsBasis"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not fix the value"
   },
@@ -5057,7 +5390,9 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Rights basis authority URI",
     "Obligation": "MAY",
-    "Vocabulary": "`http://id.loc.gov/vocabulary/preservation/rightsBasis`",
+    "Vocabulary": [
+      "http://id.loc.gov/vocabulary/preservation/rightsBasis"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not fix the value"
   },
@@ -5074,7 +5409,10 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Rights basis value URI",
     "Obligation": "MAY",
-    "Vocabulary": "`http://id.loc.gov/vocabulary/preservation/rightsBasis/oth``http://id.loc.gov/vocabulary/preservation/rightsBasis/lic`",
+    "Vocabulary": [
+      "http://id.loc.gov/vocabulary/preservation/rightsBasis/oth",
+      "http://id.loc.gov/vocabulary/preservation/rightsBasis/lic"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not fix the value"
   },
@@ -5091,7 +5429,7 @@
     "Datatype": "",
     "Name": "Other rights information",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -5108,7 +5446,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Other rights basis",
     "Obligation": "MUST",
-    "Vocabulary": "`rightsstatement`",
+    "Vocabulary": [
+      "rightsstatement"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -5125,7 +5465,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Other rights basis authority",
     "Obligation": "MUST",
-    "Vocabulary": "`dcterms`",
+    "Vocabulary": [
+      "dcterms"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS makes the attribute optional and does not fix the value"
   },
@@ -5142,7 +5484,9 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Other rights basis authority URI",
     "Obligation": "MUST",
-    "Vocabulary": "`http://purl.org/dc/terms/`",
+    "Vocabulary": [
+      "http://purl.org/dc/terms/"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS makes the attribute optional and does not fix the value"
   },
@@ -5159,7 +5503,9 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Other rights basis value URI",
     "Obligation": "MUST",
-    "Vocabulary": "`http://purl.org/dc/terms/RightsStatement`",
+    "Vocabulary": [
+      "http://purl.org/dc/terms/RightsStatement"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS makes the attribute optional and does not fix the value"
   },
@@ -5176,7 +5522,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Other rights note",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "Yes",
     "Cardinality XSD": ""
   },
@@ -5193,7 +5539,7 @@
     "Datatype": "",
     "Name": "Linked object identifier",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows zero or more"
   },
@@ -5210,7 +5556,9 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Linked object identifier type",
     "Obligation": "MUST",
-    "Vocabulary": "`UUID`",
+    "Vocabulary": [
+      "UUID"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -5227,7 +5575,7 @@
     "Datatype": "[UUID](../2_terminology.md#uuid)",
     "Name": "Linked object identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -5244,7 +5592,7 @@
     "Datatype": "",
     "Name": "Rights extension",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows zero or more extensions"
   },
@@ -5261,7 +5609,7 @@
     "Datatype": "",
     "Name": "Access policy",
     "Obligation": "MUST",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -5278,7 +5626,7 @@
     "Datatype": "",
     "Name": "Access permission",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -5295,7 +5643,22 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Access permission URI",
     "Obligation": "MUST",
-    "Vocabulary": "`https://data.hetarchief.be/id/rights/onderwijs-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/onderwijs-metadata-beperkt-raadplegen``https://data.hetarchief.be/id/rights/onderwijs-materiaal-deels-raadplegen``https://data.hetarchief.be/id/rights/onderzoek-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/onderzoek-metadata-uitgebreid-raadplegen``https://data.hetarchief.be/id/rights/intramuros-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/intramuros-metadata-uitgebreid-raadplegen``https://data.hetarchief.be/id/rights/tussencontentpartners-metadata-uitgebreid-raadplegen``https://data.hetarchief.be/id/rights/tussencontentpartners-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/publiek-metadata-beperkt-raadplegen``https://data.hetarchief.be/id/rights/publiek-metadata-uitgebreid-raadplegen``https://data.hetarchief.be/id/rights/publiek-materiaal-volledig-raadplegen``https://data.hetarchief.be/id/rights/publiek-materiaal-deels-raadplegen``https://data.hetarchief.be/id/rights/publiek-materiaal-volledig-downloaden`",
+    "Vocabulary": [
+      "https://data.hetarchief.be/id/rights/onderwijs-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/onderwijs-metadata-beperkt-raadplegen",
+      "https://data.hetarchief.be/id/rights/onderwijs-materiaal-deels-raadplegen",
+      "https://data.hetarchief.be/id/rights/onderzoek-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/onderzoek-metadata-uitgebreid-raadplegen",
+      "https://data.hetarchief.be/id/rights/intramuros-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/intramuros-metadata-uitgebreid-raadplegen",
+      "https://data.hetarchief.be/id/rights/tussencontentpartners-metadata-uitgebreid-raadplegen",
+      "https://data.hetarchief.be/id/rights/tussencontentpartners-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-metadata-beperkt-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-metadata-uitgebreid-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-materiaal-volledig-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-materiaal-deels-raadplegen",
+      "https://data.hetarchief.be/id/rights/publiek-materiaal-volledig-downloaden"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -5312,7 +5675,7 @@
     "Datatype": "",
     "Name": "Access prohibition",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -5329,7 +5692,15 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Prohibition motivation",
     "Obligation": "MUST",
-    "Vocabulary": "`contractual-agreements``portrait-right``gdpr-privacy``legally-determined``ethics``work-product``internal-policy`",
+    "Vocabulary": [
+      "contractual-agreements",
+      "portrait-right",
+      "gdpr-privacy",
+      "legally-determined",
+      "ethics",
+      "work-product",
+      "internal-policy"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -5346,7 +5717,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Prohibition note",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "Extension-specific construct"
   },
@@ -5363,7 +5734,7 @@
     "Datatype": "",
     "Name": "Reuse-condition statement",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not distinguish rights bases"
   },
@@ -5380,7 +5751,15 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Rights-status identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "`https://rightsstatements.org/vocab/InC/1.0/``https://rightsstatements.org/vocab/InC-OW-EU/1.0/``http://rightsstatements.org/vocab/InC-RUU/1.0/``https://rightsstatements.org/vocab/UND/1.0/``https://rightsstatements.org/vocab/CNE/1.0/``https://creativecommons.org/publicdomain/mark/1.0/``http://rightsstatements.org/vocab/NoC-CR/1.0/`",
+    "Vocabulary": [
+      "https://rightsstatements.org/vocab/InC/1.0/",
+      "https://rightsstatements.org/vocab/InC-OW-EU/1.0/",
+      "http://rightsstatements.org/vocab/InC-RUU/1.0/",
+      "https://rightsstatements.org/vocab/UND/1.0/",
+      "https://rightsstatements.org/vocab/CNE/1.0/",
+      "https://creativecommons.org/publicdomain/mark/1.0/",
+      "http://rightsstatements.org/vocab/NoC-CR/1.0/"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   },
@@ -5397,7 +5776,7 @@
     "Datatype": "",
     "Name": "Reuse-condition statement",
     "Obligation": "MAY",
-    "Vocabulary": "",
+    "Vocabulary": [],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS does not distinguish rights bases"
   },
@@ -5414,7 +5793,15 @@
     "Datatype": "[URI](../2_terminology.md#uri)",
     "Name": "Rights-status identifier value",
     "Obligation": "MUST",
-    "Vocabulary": "`https://rightsstatements.org/vocab/InC/1.0/``https://rightsstatements.org/vocab/InC-OW-EU/1.0/``http://rightsstatements.org/vocab/InC-RUU/1.0/``https://rightsstatements.org/vocab/UND/1.0/``https://rightsstatements.org/vocab/CNE/1.0/``https://creativecommons.org/publicdomain/mark/1.0/``http://rightsstatements.org/vocab/NoC-CR/1.0/`",
+    "Vocabulary": [
+      "https://rightsstatements.org/vocab/InC/1.0/",
+      "https://rightsstatements.org/vocab/InC-OW-EU/1.0/",
+      "http://rightsstatements.org/vocab/InC-RUU/1.0/",
+      "https://rightsstatements.org/vocab/UND/1.0/",
+      "https://rightsstatements.org/vocab/CNE/1.0/",
+      "https://creativecommons.org/publicdomain/mark/1.0/",
+      "http://rightsstatements.org/vocab/NoC-CR/1.0/"
+    ],
     "Covered by XSD": "No",
     "Cardinality XSD": "PREMIS allows any string"
   }

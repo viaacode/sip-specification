@@ -12,7 +12,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP2",
@@ -27,7 +27,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP3",
@@ -42,7 +42,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP4",
@@ -57,7 +57,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP5",
@@ -72,7 +72,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP6",
@@ -87,7 +87,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP7",
@@ -102,7 +102,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP8",
@@ -117,7 +117,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP9",
@@ -132,7 +132,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP10",
@@ -147,7 +147,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP11",
@@ -162,7 +162,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP12",
@@ -177,7 +177,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP13",
@@ -192,7 +192,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP14",
@@ -207,7 +207,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP15",
@@ -222,7 +222,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP16",
@@ -237,7 +237,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP17",
@@ -252,7 +252,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP18",
@@ -267,7 +267,7 @@
     "Datatype": "",
     "Name": "PREMIS significant properties extension",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP19",
@@ -282,7 +282,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP20",
@@ -297,7 +297,7 @@
     "Datatype": "[`xsd:nonNegativeInteger`](http://www.w3.org/2001/XMLSchema#nonNegativeInteger)",
     "Name": "Number of reels",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP21",
@@ -312,7 +312,7 @@
     "Datatype": "[`xsd:boolean`](http://www.w3.org/2001/XMLSchema#boolean)",
     "Name": "Has missing audio reels",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP22",
@@ -327,7 +327,7 @@
     "Datatype": "[`xsd:boolean`](http://www.w3.org/2001/XMLSchema#boolean)",
     "Name": "Has missing image reels",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP23",
@@ -342,7 +342,7 @@
     "Datatype": "",
     "Name": "Stored at",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP43",
@@ -357,7 +357,7 @@
     "Datatype": "",
     "Name": "Physical carrier",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP24",
@@ -372,7 +372,7 @@
     "Datatype": "",
     "Name": "Image reel",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP25",
@@ -387,7 +387,7 @@
     "Datatype": "",
     "Name": "Audio reel",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP26",
@@ -402,7 +402,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Identifier",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP27",
@@ -417,7 +417,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Storage medium",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP28",
@@ -432,7 +432,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Aspect ratio",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP29",
@@ -447,7 +447,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Material",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP30",
@@ -462,7 +462,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Preservation problem",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP44",
@@ -477,7 +477,7 @@
     "Datatype": "",
     "Name": "Brand",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP45",
@@ -492,7 +492,7 @@
     "Datatype": "",
     "Name": "Brand name",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP46",
@@ -507,7 +507,7 @@
     "Datatype": "Information needed to retrieve a physical item from its physical storage location or a file from the storage system, or to access a bitstream within a file.",
     "Name": "Storage location value",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP31",
@@ -522,7 +522,7 @@
     "Datatype": "[String](../2_terminology.md#string)",
     "Name": "Stock type",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP32",
@@ -537,7 +537,13 @@
     "Datatype": "[String](../2_terminology.md#string); fixed vocabulary",
     "Name": "Coloring type",
     "Obligation": "MAY",
-    "Vocabulary": "`BandW`, `Color`, `Colorized`, `Composite`, `UnknownColorType`"
+    "Vocabulary": [
+      "BandW",
+      "Color",
+      "Colorized",
+      "Composite",
+      "UnknownColorType"
+    ]
   },
   {
     "ID": "FICP33",
@@ -552,7 +558,7 @@
     "Datatype": "",
     "Name": "Has captioning",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP34",
@@ -567,7 +573,7 @@
     "Datatype": "",
     "Name": "Open captions",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP35",
@@ -582,7 +588,7 @@
     "Datatype": "[BCP47](../2_terminology.md#bcp47)",
     "Name": "Open captions language",
     "Obligation": "MAY",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP36",
@@ -597,7 +603,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP37",
@@ -612,7 +618,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP38",
@@ -627,7 +633,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP39",
@@ -642,7 +648,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP40",
@@ -657,7 +663,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP41",
@@ -672,7 +678,7 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   },
   {
     "ID": "FICP42",
@@ -687,6 +693,6 @@
     "Datatype": "",
     "Name": "",
     "Obligation": "MUST",
-    "Vocabulary": ""
+    "Vocabulary": []
   }
 ]
