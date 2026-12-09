@@ -326,14 +326,13 @@ root_directory
 | Cardinality | 1..1 |
 | Obligation | MUST |
 
-<!-- TODO: link to thesaurus once available -->
 
 | Element | `mods:mods/mods:name/mods:role/mods:roleTerm[@type="text"]` |
 |-----------------------|-----------|
 | Name | Role of a person |
 | Description | Designates the relationship (role) of the person or organization to the written work.  |
 | Datatype | [String](../2_terminology.md#string) |
-| Vocabulary | See the lists of roles for [makers](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#mogelijke-sleutels-1), [contributors](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#bijdrager), and [publisher](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#mogelijke-sleutels-3).  |
+| Vocabulary | See the lists of roles for [makers](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_1), [contributors](../../../../metadata/viaa/algemeen.md#bijdrager), and [publisher](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_3).  |
 | Cardinality | 0..1 |
 | Obligation | SHOULD |
 

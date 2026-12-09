@@ -218,7 +218,7 @@ In total, the SIP contains 12 metadata files:
 The `dc+schema.xml` of the package level describes the IE using [the DCTERMS](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) and the [Schema](https://schema.org) metadata models.
 It contains minimal metadata such as a title, a description, an identifier, a date of creation and of issuance, and additional metadata such as the dimensions of the artwork, information about the artist, the art medium and the type of artwork.
 
-The identifier in the `<dcterms:identifier/>` element is used to link the `dc+schema.xml` file to the corresponding PREMIS object in the `preservation/premis.xml` file of the package level (see [here](../sip_structure/5_structure_package.md#shareduuidinfo) for more information).
+The identifier in the `<dcterms:identifier/>` element is used to link the `dc+schema.xml` file to the corresponding PREMIS object in the `preservation/premis.xml` file of the package level (see [here](../profiles/basic.md#connecting-the-descriptive-metadata-to-premis) for more information).
 
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
@@ -401,7 +401,7 @@ Note that the identifier in the `<premis:objectIdentifier>` element is shared wi
 The `dc+schema.xml` of the representation level describes the representation using [the DCTERMS metadata schema](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/).
 It contains minimal metadata about licenses that might divert from the IE's license.
 
-The identifier is used to link the `dc+schema.xml` file to the corresponding PREMIS object in the `preservation/premis.xml` file of the package level (see [here](../sip_structure/5_structure_package.md#shareduuidinfo) for more information).
+The identifier is used to link the `dc+schema.xml` file to the corresponding PREMIS object in the `preservation/premis.xml` file of the package level (see [here](../profiles/basic.md#connecting-the-descriptive-metadata-to-premis) for more information).
 
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
