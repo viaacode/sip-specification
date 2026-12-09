@@ -86,12 +86,12 @@ A summary of all possible references and their obligation is given in the table 
 
 | Pointer | Obligation | Target |
 | ------- | ---------- | ---------- |
-| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Representations']/fptr/@FILEID`](#structMap-csip-div-div-representations-fptr-fileid) | MUST | [`mets/fileSec/fileGrp/@ID`](#fileGrp-id).  |
-| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Metadata']/@DMDID`](#structMap-csip-div-div-metadata-dmdid) | MUST | [`mets/dmdSec/@ID`](#dmdSec-id) |
-| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Metadata']/@ADMID`](#structMap-csip-div-div-metadata-admid) | MUST | [`mets/amdSec/digiprovMD/@ID`](#digiprovMD-id) |
-| [`mets/fileSec/fileGrp/@ADMID`](#fileGrp-admid) | MAY | [`mets/amdSec/digiprovMD/@ID`](#digiprovMD-id) |
-|[`mets/fileSec/fileGrp/file/@DMDID`](#fileGrp-file-dmdid) | MAY | [`mets/dmdSec/@ID`](#dmdSec-id) |
-| [`mets/fileSec/fileGrp/file/@ADMID`](#fileGrp-file-admid) | MAY | [`mets/amdSec/digiprovMD/@ID`](#digiprovMD-id) |
+| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Representations']/fptr/@FILEID`](#MSIP229) | MUST | [`mets/fileSec/fileGrp/@ID`](./5_structure_package.md#MSIP107). |
+| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Metadata']/@DMDID`](./5_structure_package.md#MSIP132) | MUST | [`mets/dmdSec/@ID`](./5_structure_package.md#MSIP55) |
+| [`mets/structMap[@LABEL='CSIP']/div/div[@LABEL='Metadata']/@ADMID`](./5_structure_package.md#MSIP131) | MUST | [`mets/amdSec/digiprovMD/@ID`](./5_structure_package.md#MSIP70) |
+| [`mets/fileSec/fileGrp/@ADMID`](./5_structure_package.md#MSIP103) | MAY | [`mets/amdSec/digiprovMD/@ID`](./5_structure_package.md#MSIP70) |
+|[`mets/fileSec/fileGrp/file/@DMDID`](./5_structure_package.md#MSIP117) | MAY | [`mets/dmdSec/@ID`](./5_structure_package.md#MSIP55) |
+| [`mets/fileSec/fileGrp/file/@ADMID`](./5_structure_package.md#MSIP116) | MAY | [`mets/amdSec/digiprovMD/@ID`](./5_structure_package.md#MSIP70) |
 
 ### `<mets>` section
 
