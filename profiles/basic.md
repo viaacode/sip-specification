@@ -267,7 +267,7 @@ root_directory
 | Name | Role creator, publisher, or contributor |
 | Description | The role with which the creator, publisher, or contributor was involved in creating, publishing or contributing to the digitally reproduced artwork.  |
 | Datatype | [String](../2_terminology.md#string) |
-| Vocabulary | See the lists of roles for [makers](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#mogelijke-sleutels-1), [contributors](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#bijdrager), and [publisher](https://developer.meemoo.be/docs/metadata/viaa/algemeen.md#mogelijke-sleutels-3).  |
+| Vocabulary | See the lists of roles for [makers](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_1), [contributors](../../../../metadata/viaa/algemeen.md#bijdrager), and [publisher](../../../../metadata/viaa/algemeen.md#mogelijke-sleutels_3).  |
 | Cardinality | 0..1 |
 | Obligation | SHOULD |
 
